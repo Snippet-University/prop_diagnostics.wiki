@@ -5,10 +5,10 @@ The Prop Diagnostic block 1st stage repo for projects that did not pass calibrat
 
 Classes tested here include:
 
-fail×
-error-handler×
-proposals×
-modifier×
-estimator×
-adjustments×
-property-diagnostics
+*fail×
+*error-handler×
+*proposals×
+*modifier×
+*estimator×
+*adjustments×
+*property-diagnostics
